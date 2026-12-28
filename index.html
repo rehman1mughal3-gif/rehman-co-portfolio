@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#080808">
+<meta name="theme-color" content="#f5f3ee">
 <meta name="description" content="REHMAN & CO — Independent digital studio for ecommerce, creative direction, performance marketing and motion content.">
 <title>REHMAN & CO — Digital Studio</title>
 <style>
@@ -112,6 +112,64 @@ header,main,footer{position:relative;z-index:2}
 @media(max-width:800px){#cosmos{opacity:.32}.marquee-band{padding:17px 0!important}.marquee-track{animation-duration:42s}.contact-inner:before{inset:-25px -12px}}
 @media(prefers-reduced-motion:reduce){#cosmos{display:none}.marquee-track{animation:none}.contact-inner:before{animation:none}}
 
+
+/* REFINED LIGHT STUDIO — calm, editorial, professional */
+:root{--bg:#f5f3ee;--panel:#fffefa;--gold:#a88752;--cream:#24231f;--muted:#77746d;--line:rgba(67,58,44,.16);--serif:Georgia,'Times New Roman',serif;--sans:Inter,Arial,sans-serif}
+html{background:#f5f3ee}
+body{background:#f5f3ee;color:#24231f;cursor:auto}
+.grain,#cosmos,.cursor-glow,#custom-cursor,#custom-cursor-ring{display:none!important}
+header{background:rgba(248,247,243,.92);border-bottom:1px solid rgba(40,36,29,.1);backdrop-filter:blur(14px)}
+.brand{color:#24231f}nav{color:#555149}nav a:hover{color:#a88752}
+.nav-cta{border-color:#a88752;color:#85683d}
+.hero{background:linear-gradient(120deg,#f8f7f3 0%,#eeece5 100%)}
+.hero:after{background:linear-gradient(90deg,transparent,#b89b6b,transparent)}
+.hero h1{color:#24231f}.hero h1 em{color:#a88752;text-shadow:none;animation:none}
+.hero-copy,.section-intro,.about-small{color:#77746d}
+.kicker,.eyebrow,.num,.arrow,.service .arrow,.project-info small{color:#967747}
+.btn{border-color:#a88752}.btn.primary{background:#a88752;color:#fff}.btn.ghost{color:#34312b;border-color:rgba(40,36,29,.25)}
+.btn:hover{box-shadow:0 10px 25px rgba(70,58,38,.1)}
+.stage{perspective:none}.orbit,.cube-wrap,.stage:before,.stage:after{display:none!important}
+.stage{height:350px;min-height:260px;background:radial-gradient(ellipse at center,rgba(185,157,111,.18),transparent 68%)}
+.stage:after{content:"REHMAN & CO";display:grid;place-items:center;width:260px;height:260px;border:1px solid rgba(168,135,82,.35);border-radius:50%;font:30px var(--serif);letter-spacing:.12em;color:#987849;display:grid!important}
+.stage-note{color:#77746d}
+.scroll-hint{color:#77746d}
+.marquee-band{background:#eae7df;border-color:rgba(67,58,44,.14)}
+.marquee-track span{color:#625d52}.marquee-track i{color:#a88752}
+.about{background:#efede7}
+.about-mark{color:rgba(168,135,82,.22);animation:none}
+.about-text{color:#302e29}.about-text span{color:#a88752}
+.services{background:#f8f7f3}
+.service-grid,.service{border-color:rgba(67,58,44,.16)}
+.service h3,.step h3{color:#292722}
+.service p,.step p{color:#77746d}
+.work{background:#eeece6}
+.project{background:#e3dfd5;border:1px solid rgba(80,68,48,.14);box-shadow:0 8px 28px rgba(50,43,31,.045)}
+.project:before{background:radial-gradient(circle at 70% 28%,rgba(183,154,105,.22),transparent 42%),linear-gradient(140deg,#e8e4da,#d9d4c8)!important}
+.project:nth-child(2):before,.project:nth-child(3):before,.project:nth-child(4):before{background:radial-gradient(circle at 40% 25%,rgba(183,154,105,.2),transparent 42%),linear-gradient(140deg,#e8e4da,#d9d4c8)!important}
+.project-art strong{color:rgba(113,88,52,.28)}
+.project-info h3{color:#292722}.project-info p{color:#6f6a60}
+.project-tag{color:#896c3e;border-color:rgba(137,108,62,.35)}
+.process{background:#f8f7f3}
+.process-grid,.step{border-color:rgba(67,58,44,.16)}
+.step b{color:#a88752;text-shadow:none}
+.contact{background:radial-gradient(ellipse at 50% 70%,rgba(183,154,105,.16),transparent 55%),#eeece6}
+.contact h2{color:#292722}.contact h2 em{color:#a88752}
+.contact p{color:#77746d}.contact-inner:before{border-color:rgba(168,135,82,.18);animation:none}
+footer{background:#e8e5dd;border-color:rgba(40,36,29,.12);color:#77746d}
+.footer-brand{color:#292722}
+.reveal{transition:opacity .65s ease,transform .65s cubic-bezier(.2,.7,.2,1);transform:translateY(18px)}
+.reveal.visible{transform:translateY(0)}
+.project,.service,.step,.btn,.nav-cta{transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease}
+.project:hover{transform:translateY(-5px)!important;box-shadow:0 18px 38px rgba(50,43,31,.1);border-color:rgba(168,135,82,.45)}
+.project:after{display:none}
+.service:hover{transform:translateX(4px)}
+.step:hover{transform:translateY(-4px)}
+.btn:hover,.nav-cta:hover{transform:translateY(-2px)}
+#preloader{display:none!important}
+#scroll-progress{background:#a88752;box-shadow:none}
+@media(max-width:800px){.hero{background:linear-gradient(150deg,#f8f7f3,#eeece6)}.stage{height:250px}.stage:after{width:190px;height:190px;font-size:23px}.about-mark{font-size:100px}.project{min-height:300px}}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}}
+
 </style>
 </head>
 <body>
@@ -197,7 +255,7 @@ document.querySelectorAll('a,button,.project,.service').forEach(el=>{
 });
 function updateProgress(){const max=document.documentElement.scrollHeight-innerHeight;progress.style.width=(max>0?scrollY/max*100:0)+'%'}
 window.addEventListener('scroll',updateProgress,{passive:true});updateProgress();
-window.addEventListener('load',()=>setTimeout(()=>document.getElementById('preloader')?.classList.add('done'),450));
+window.addEventListener('load',()=>document.getElementById('preloader')?.classList.add('done'));
 document.querySelectorAll('.project').forEach(card=>{
  card.addEventListener('pointermove',e=>{
   if(innerWidth<801)return;
